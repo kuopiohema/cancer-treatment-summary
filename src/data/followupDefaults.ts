@@ -17,7 +17,7 @@ export const followupDefaults = {
     vaccination: {
         influenza: 'Influenssarokotus vuosittain, kunnes ei enää kuulu riskiryhmään.',
         unvaccinated: 'Annetaan kansallisen rokotusohjelman mukaiset rokotteet.',
-        interrupted: 'Rokottamista jatketaan kansallisen rokotusohjelman mukaisesti siitä, mihin ennen hoitoja jäätiin. Lisäksi annetaan tarvittaessa tehosterokotteet erillisen ohjeen mukaan.',
+        interrupted: 'Rokottamista jatketaan kansallisen rokotusohjelman mukaisesti siitä, mihin ennen hoitoja jäätiin. Lisäksi annetaan tarvittaessa tehosterokotteet sekä tutkitaan rokotevasteet erillisen ohjeen mukaan.',
         standardRisk: 'Rokotuksia voidaan antaa aikaisintaan 3 kk kuluttua hoitojen loppumisesta. Poikkeuksena eläviä, heikennettyjä taudinaiheuttajia sisältävät rokotteet (esim. MPR, vesirokko, influenssa-nenäsumute), joita voidaan antaa aikaisintaan 6 kk kuluttua hoitojen loppumisesta.',
         highRisk: 'Rokotuksia voidaan antaa aikaisintaan 6 kk kuluttua hoitojen loppumisesta.',
         autoSCT: 'Autologisen kantasolusiirron jälkeen rokotesuojan varmistamiseksi rokotusohjelma aloitetaan alusta, tästä annetaan erillinen ohje.',
